@@ -1,0 +1,59 @@
+app:
+  name: Балансировщик
+  version: 3.0.0
+  host: 0.0.0.0
+  port: 8080
+settings:
+  interval_seconds: 5
+  auto_mode: true
+  dry_run: true
+  minimum_score: 30.0
+  switch_margin: 5.0
+  bad_cycles_before_switch: 3
+  switch_cooldown_seconds: 15
+  switching_mode: both
+  verify_after_switch: true
+  rollback_on_verify_failure: true
+  traffic_guard_enabled: false
+  traffic_switch_block_mbps: 20
+  idle_rebalance_enabled: true
+  idle_cycles_before_rebalance: 3
+  rebalance_min_difference_percent: 15
+  rebalance_max_score_loss: 10
+scoring:
+  ping_weight: 25
+  jitter_weight: 20
+  loss_weight: 30
+  download_weight: 15
+  upload_weight: 10
+  max_ping_ms: 100
+  max_jitter_ms: 50
+  max_download_mbps: 1000
+  max_upload_mbps: 1000
+  ping_targets:
+  - 1.1.1.1
+  - 8.8.8.8
+lan:
+  interface: enp4s0
+  address: 192.168.100.1/24
+  subnet: 192.168.100.0/24
+  dhcp:
+    enabled: true
+    start: 192.168.100.100
+    end: 192.168.100.200
+    lease_time: 12h
+wan:
+- name: ISP1
+  interface: enp2s0
+  method: dhcp
+  gateway: auto
+  table: 101
+  metric: 10
+  target: 1.1.1.1
+  capacity_mbps: 100
+clients:
+  names: {}
+  assignments: {}
+management:
+  interface: enp2s0
+  address: 172.21.197.197/23

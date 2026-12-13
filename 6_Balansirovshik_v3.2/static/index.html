@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      Балансировщик 3.1
+    </title>
+    <link rel="stylesheet" href="/static/style.css?v=3.2">
+  </head>
+  <body>
+    <div class="app">
+      <aside>
+        <div class="brand">
+          <div class="brand-mark">
+            ◈
+          </div>
+          <div>
+            <b>
+              БАЛАНСИРОВЩИК
+            </b>
+            <small>
+              3.1
+            </small>
+          </div>
+        </div>
+        <nav id="nav">
+          <button class="active" data-page="home">
+            ⌂
+            <span>
+              Главная
+            </span>
+          </button>
+          <button data-page="stats">
+            ◌
+            <span>
+              Анализатор
+            </span>
+          </button>
+          <button data-page="wan">
+            ◎
+            <span>
+              Speedtest
+            </span>
+          </button>
+          <button data-page="balance">
+            ⚖
+            <span>
+              Маршрутизация
+            </span>
+          </button>
+          <button data-page="clients">
+            ▣
+            <span>
+              Клиенты
+            </span>
+          </button>
+          <button data-page="traffic">
+            ⇅
+            <span>
+              Traffic Guard
+            </span>
+          </button>
+          <button data-page="logs">
+            ▤
+            <span>
+              События
+            </span>
+          </button>
+          <button data-page="diagnostics">
+            ⌕
+            <span>
+              Диагностика
+            </span>
+          </button>
+          <button data-page="system">
+            ▦
+            <span>
+              Система
+            </span>
+          </button>
+          <button data-page="settings">
+            ⚙
+            <span>
+              Настройки
+            </span>
+          </button>
+        </nav>
+        <div class="side-bottom">
+          <span class="dot ok">
+          </span>
+          <span id="sideStatus">
+            Система OK
+          </span>
+        </div>
+      </aside>
+      <main>
+        <header>
+          <div>
+            <div class="eyebrow">
+              СЕТЕВОЙ КОНТРОЛЬ
+            </div>
+            <h1 id="title">
+              Главная
+            </h1>
+          </div>
+          <div class="header-actions">
+            <button id="refresh" class="ghost">
+              ↻ Обновить
+            </button>
+            <div class="system-pill">
+              <span class="dot ok">
+              </span>
+              <span id="topStatus">
+                ONLINE
+              </span>
+            </div>
+          </div>
+        </header>
+        <section id="content" aria-live="polite">
+          <div class="card">
+            <div class="muted">
+              Загрузка веб-панели…
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="/static/app.js?v=3.2">
+    </script>
+  </body>
+</html>

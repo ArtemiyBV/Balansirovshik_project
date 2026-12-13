@@ -1,0 +1,83 @@
+settings:
+  
+  interval_seconds: 5
+
+  
+  
+  auto_mode: true
+
+  
+  dry_run: false
+
+  
+  minimum_score: 30.0
+
+  
+  
+  switch_margin: 5.0
+
+  
+  bad_cycles_before_switch: 2
+
+scoring:
+  
+  ping_weight: 25
+  jitter_weight: 20
+  loss_weight: 30
+  download_weight: 15
+  upload_weight: 10
+
+  
+  max_ping_ms: 100
+  max_jitter_ms: 50
+  max_download_mbps: 1000
+  max_upload_mbps: 1000
+
+  
+  
+  ping_targets:
+    - "1.1.1.1"
+    - "8.8.8.8"
+
+lan:
+  interface: "CHANGE_ME"
+  subnet: "192.168.1.0/24"
+
+wan:
+  
+  
+  - name: "ISP1"
+    interface: "CHANGE_ME"
+    gateway: "192.168.10.1"
+    table: 101
+    metric: 10
+    target: "1.1.1.1"
+
+  - name: "ISP2"
+    interface: "CHANGE_ME"
+    gateway: "192.168.20.1"
+    table: 102
+    metric: 20
+    target: "8.8.8.8"
+
+  - name: "ISP3"
+    interface: "CHANGE_ME"
+    gateway: "192.168.30.1"
+    table: 103
+    metric: 30
+    target: "1.0.0.1"
+
+  - name: "ISP4"
+    interface: "CHANGE_ME"
+    gateway: "192.168.40.1"
+    table: 104
+    metric: 40
+    target: "9.9.9.9"
+
+clients:
+  
+  
+  
+  names:
+    "192.168.1.10": "Gaming-PC"
+    "192.168.1.11": "Office-PC"

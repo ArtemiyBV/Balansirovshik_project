@@ -1,0 +1,13 @@
+[Unit]
+Description=Балансировщик 2.6 Policy Routing
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=__ROOT__
+ExecStart=__ROOT__/scripts/apply-network.py
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

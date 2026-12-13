@@ -1,0 +1,15 @@
+[Unit]
+Description=Балансировщик 2.6 Web + Analyzer
+After=network-online.target balansirovshik-network.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=__ROOT__
+ExecStart=__PYTHON__ -m backend.run
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=false
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,37 @@
+app:
+  name: "Балансировщик"
+  version: "2.5.0"
+  host: "0.0.0.0"
+  port: 8080
+  ui_mode: "normal"
+settings:
+  interval_seconds: 5
+  auto_mode: true
+  dry_run: true
+  minimum_score: 30.0
+  switch_margin: 5.0
+  bad_cycles_before_switch: 3
+  switch_cooldown_seconds: 15
+  switching_mode: "both" 
+scoring:
+  ping_weight: 25
+  jitter_weight: 20
+  loss_weight: 30
+  download_weight: 15
+  upload_weight: 10
+  max_ping_ms: 100
+  max_jitter_ms: 50
+  max_download_mbps: 1000
+  max_upload_mbps: 1000
+  ping_targets: ["1.1.1.1", "8.8.8.8"]
+lan:
+  interface: ""
+  subnet: "192.168.100.0/24"
+  address: "192.168.100.1/24"
+  dhcp:
+    enabled: true
+    start: "192.168.100.100"
+    end: "192.168.100.200"
+wan: []
+clients:
+  names: {}

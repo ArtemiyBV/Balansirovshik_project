@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      Балансировщик 2.6.1
+    </title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="app">
+      <aside>
+        <div class="brand">
+          <div class="brand-mark">
+            ◈
+          </div>
+          <div>
+            <b>
+              БАЛАНСИРОВЩИК
+            </b>
+            <small>
+              2.6.1
+            </small>
+          </div>
+        </div>
+        <nav id="nav">
+          <button class="active" data-page="home">
+            ⌂
+            <span>
+              Главная
+            </span>
+          </button>
+          <button data-page="stats">
+            ◌
+            <span>
+              Статистика
+            </span>
+          </button>
+          <button data-page="wan">
+            ◎
+            <span>
+              Провайдеры
+            </span>
+          </button>
+          <button data-page="clients">
+            ▣
+            <span>
+              Клиенты
+            </span>
+          </button>
+          <button data-page="balance">
+            ⚖
+            <span>
+              Балансировка
+            </span>
+          </button>
+          <button data-page="settings">
+            ⚙
+            <span>
+              Настройки
+            </span>
+          </button>
+          <button data-page="logs">
+            ▤
+            <span>
+              Журнал
+            </span>
+          </button>
+        </nav>
+        <div class="side-bottom">
+          <span class="dot ok">
+          </span>
+          <span id="sideStatus">
+            Система OK
+          </span>
+        </div>
+      </aside>
+      <main>
+        <header>
+          <div>
+            <div class="eyebrow">
+              СЕТЕВОЙ КОНТРОЛЬ
+            </div>
+            <h1 id="title">
+              Главная
+            </h1>
+          </div>
+          <div class="header-actions">
+            <button id="refresh" class="ghost">
+              ↻ Обновить
+            </button>
+            <div class="mode">
+              <span>
+                Режим
+              </span>
+              <button id="modeBtn">
+                Обычный
+              </button>
+            </div>
+            <div class="system-pill">
+              <span class="dot ok">
+              </span>
+              <span id="topStatus">
+                ONLINE
+              </span>
+            </div>
+          </div>
+        </header>
+        <section id="content">
+        </section>
+      </main>
+    </div>
+    <script src="/static/app.js">
+    </script>
+  </body>
+</html>
